@@ -16,7 +16,7 @@
 
 2. Edit `config/site.config.js` and modify the options to your need. TODO: doc
 
-3. Login into your cloudflare and create a new application.
+3. Login into your cloudflare, navigate to `Workers & Pages - Overview` and create a new application.
 
    <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/54221ad7-9d9e-4de7-8fdf-56e24db719e1" alt="cloudflare" width="1024"/>
 
