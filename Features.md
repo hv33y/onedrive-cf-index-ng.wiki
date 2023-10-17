@@ -1,13 +1,19 @@
 # Password protected folders
 You can now protect a folder or directory with passwords.
 
-## Method
+
+https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/a78906c6-0cd6-4f35-9c4d-dee0d3989d1f
+
+
+
+**Method**
 - Declare the protected folder's path under protectedRoutes (which is an array) in config/site.json.
 - Create a plain text file that is named `.password` (character for character, must be this name), and move this file under the folder that you wish to password protect.
 - Open this .password file with a text editor, like VS Code or Notepad, and save the password inside (in plain text format).
 - Finally, make sure Cloudflare have redeployed your project so your website picks up the newest protected folder configs.
 
-## Details
+**Details**
+
 If you are wondering what to define in protectedRoutes, here is an example.
 
 Suppose we have the following folder structure:
@@ -38,15 +44,17 @@ If you want to add another route, then add it to the next item in the array.
 ],
 ```
 If there is no directory for you to password protect and you want to disable this function, you can simply pass an empty array [] to protectedRoutes.
+
 ```
 "protectedRoutes": [],
 ```
-If you are confused about whether you need to encrypt your password, don't. Put that plain text inside .password. Whatever you save inside .password, you are going to use as the password for entering the protected directory.
+If you are confused about whether you need to encrypt your password, don't. Put that *plain text* inside .password. Whatever you save inside .password, you are going to use as the password for entering the protected directory.
+
+![dot-password-file](https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/9b361fdd-2778-4e49-b984-81b7925bf9b0)
 
 
-What to write inside .password
+**Caveats**
 
-## Caveats
 Yes, all seemingly secure protections come at a cost.
 
 The direct link of the files under your protected directory can be shared with the URL parameter &odpt=<hashed_token> (This link can be copied via `Copy direct link` Button), if you really want to:
@@ -56,4 +64,4 @@ https://pan.lyc8503.site/api/raw?path=/Demo/%F0%9F%98%8EAnother%20Private%20Fold
 ```
 Whether or not this exposes your password, protected files, personal information, etc., is all unknown. Use at your own risk.
 
-I personally cannot guarantee that this protection is impenetrable and fully secure. Hence, I would not recommend protecting sensitive information with this method. Think of this as an extra layer of annoyance to keep files you want to share with only the people you wish.
+I personally cannot guarantee that this protection is impenetrable and fully secure. Hence, **I would not recommend protecting sensitive information with this method**. Think of this as an extra layer of annoyance to keep files you want to share with only the people you wish.
