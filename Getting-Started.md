@@ -70,4 +70,4 @@
    
    <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/57c08b68-9b42-4aef-a3d3-dd3042605b39" alt="bind" width="1024"/>
 
-   If you have finished the setup wizard but again get redirected to `Step 1`, it may be caused by cache or Cloudflare KV's latency, please try force refreshing your page after 1~2 minutes.
+   If you have finished the setup wizard but again get redirected to `Step 1`, it may be caused by cache or Cloudflare KV's latency, please try manually revisiting `https://<YOUR_PROJ_NAME>-xxx.pages.dev` 1~2 minutes later.
