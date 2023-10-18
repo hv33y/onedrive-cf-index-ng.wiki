@@ -7,8 +7,12 @@ There are two config files: `config/api.config.js` and `config/site.config.js`.
 
 Only make changes here if you think you have to.
 
-- If you are not the admin of your OneDrive account (which may happen to OneDrive business, educational or E5 subscription accounts), you may need to define your own `clientId` and `obfuscatedClientSecret`. More on this here [Using your own client id and secret](./advanced#using-your-own-clientid-and-clientsecret-1).
-- If you are a OneDrive 世纪互联 user, you should change `authApi` and `driveApi` (which you should have already done so in [Getting started - Modify API settings](./getting-started#modify-api-settings-optional-1)).
+- If you are not the admin of your OneDrive account (which may happen to OneDrive business, educational or E5 subscription accounts), you may need to define your own `clientId` and `obfuscatedClientSecret`. More on this here [Using your own client id and secret](https://github.com/lyc8503/onedrive-cf-index-ng/wiki/Features#password-protected-folders).
+- If you are a OneDrive 世纪互联 user, you should change `authApi` and `driveApi` as below.
+```
+authApi: "https://login.partner.microsoftonline.cn/common/oauth2/v2.0/token",
+driveApi: "https://microsoftgraph.chinacloudapi.cn/v1.0/me/drive",
+```
 
 {/* you may also need to change `directLinkRegex` to use the proxied download functions. Check here [Proxied download (disabled)](todo). */}
 
@@ -18,7 +22,7 @@ A couple of configurations are extracted for you to customise your site, these c
 
 ### `userPrincipalName`
 
-You have already defined this in [Getting started](https://github.com/lyc8503/onedrive-cf-index-ng/wiki/Getting-Started) for the OAuth process.
+Used to verify your identity when doing OAuth. It is usually your Microsoft email address when you log into your OneDrive.
 
 ### `icon` - Icons and favicons
 
@@ -46,7 +50,7 @@ The name of your website. Present alongside your icon.
 
 ### `baseDirectory`
 
-The folder that you are to share publicly with onedrive-vercel-index. You should have already defined this.
+The folder that you are to share publicly with onedrive-cf-index-ng.
 
 ### `maxItems`
 
