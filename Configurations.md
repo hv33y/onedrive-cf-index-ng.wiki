@@ -7,7 +7,7 @@ There are two config files: `config/api.config.js` and `config/site.config.js`.
 
 Only make changes here if you think you have to.
 
-- If you are not the admin of your OneDrive account (which may happen to OneDrive business, educational or E5 subscription accounts), you may need to define your own `clientId` and `obfuscatedClientSecret`. More on this here [Using your own client id and secret](https://github.com/lyc8503/onedrive-cf-index-ng/wiki/Features#password-protected-folders).
+- If you are not the admin of your OneDrive account (which may happen to OneDrive business, educational or E5 subscription accounts), you may need to define your own `clientId` and `obfuscatedClientSecret`. More on this here [Using your own client id and secret](https://ovi.swo.moe/docs/advanced#using-your-own-clientid-and-clientsecret).
 - If you are a OneDrive 世纪互联 user, you should change `authApi` and `driveApi` as below.
 ```
 authApi: "https://login.partner.microsoftonline.cn/common/oauth2/v2.0/token",
