@@ -42,8 +42,32 @@
 
 4. Change settings and bind KV storage
 
+   Navigate to `Settings - Functions - Compatibility flags`, set `nodejs_compat` for `Production compatibility flags`
 
+   <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/3ebf6df9-d674-4188-9d4d-b5b3d6184ac6" alt="func" width="1024"/>
 
+   <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/c33c0dd2-6208-414d-9cb5-814214f8511a" alt="compatibility" width="1024"/>
    
+   At last, you also need to bind a KV storage.
+   
+   Navigate to `Workers & Pages - KV`, create a KV storage and choose whatever name you like.
+
+   <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/df2a3137-4f8d-4fd9-b81c-69cc665cb21a" alt="kv" width="1024"/>
+
+   Get back to your pages config (`Workers & Pages - Overview - <YOUR_PROJ_NAME> - Settings - Functions`)
+
+   <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/87939c95-1387-4623-946a-5956538d9020" alt="func" width="1024"/>
+
+   Bind the created KV storage with `Variable name` set to `ONEDRIVE_CF_INDEX_KV`.
+
+   <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/d0044b06-b837-4edf-9f6a-b7fdad31b394" alt="bind" width="1024"/>
+
+   Now all config is done! Trigger a redeployment manually via Cloudflare dashboard as below or via modifying a random file in your GitHub repo to pick up the new config.
+   
+   <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/e5a46ebe-c271-4ae2-9091-5473f71c3d7e" alt="bind" width="1024"/>
+
+5. Now visit the `<YOUR_PROJ_NAME>-xxx.pages.dev` domain and you will see the guide to setup your account.
+   
+   <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/57c08b68-9b42-4aef-a3d3-dd3042605b39" alt="bind" width="1024"/>
 
    
