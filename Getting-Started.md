@@ -14,7 +14,15 @@
 
    <img src="https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/dc3e2e94-623c-47d5-a52f-04b2cec1d4d5" alt="options" width="1024"/>
 
-2. Edit `config/site.config.js` and modify the options to your need. TODO: doc
+2. Edit `config/site.config.js` and modify the options to your need.
+   
+   Basically if you're Onedrive international user with admin privilege, **All you need to change is `userPrincipalName` and `baseDirectory` for this to work.**
+   
+   But you may go through `config/site.config.js` to see if you want to customize your page.
+   
+   If you're using 世纪互联 or not having admin privilege on your organization, please refer to docs for more info.
+   
+   More docs: https://github.com/lyc8503/onedrive-cf-index-ng/wiki/Configurations
 
 3. Login into your cloudflare, navigate to `Workers & Pages - Overview` and create a new application.
 
