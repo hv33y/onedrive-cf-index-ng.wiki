@@ -1,6 +1,8 @@
 # Password protected folders
 You can now protect a folder or directory with passwords.
 
+**NOTE**: This function only protects the actual contents of the file, users who do not know the password can still learn the file name through the search function. Please do not include sensitive information in the file name. Before using this feature, please be sure to read `Caveats` at the end of this page.
+
 https://github.com/lyc8503/onedrive-cf-index-ng/assets/36782264/a78906c6-0cd6-4f35-9c4d-dee0d3989d1f
 
 **Method**
